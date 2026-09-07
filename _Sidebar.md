@@ -7,11 +7,11 @@
 - [[Speech Models]]
 - [[Translation]]
 - [[Outputs and Viewers]]
-- [[Stream Deck Plugin]]
 
-**Hosting & configuration**
+**Sharing & hosting**
+- [[Sharing The Link]]
+- [[Hosted Relay]]
 - [[Relay Server]]
-- [[Control API]]
 - [[Configuration Reference]]
 - [[Updates]]
 
